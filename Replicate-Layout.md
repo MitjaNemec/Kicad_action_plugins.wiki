@@ -1,1 +1,1 @@
-# Replicate Layout
+Documentation for Replicate Layout action plugin
